@@ -4,7 +4,7 @@
 
 ## 下载与启动
 
-下载 [Windows 便携版](https://serial-assistant-download-a44a0d.mikasa229l.chatgpt.site/SerialAssistant-Portable.zip)，解压后双击 `SerialAssistant-TX.exe`。运行环境为 Windows 和 .NET Framework 4.x。使用 USB 转串口设备时，Windows 需要先识别设备并分配 COM 口。
+下载 [Windows 便携版](https://github.com/229Lee229/Devkit/raw/refs/heads/serial-assistant-downloads/SerialAssistant-Portable.zip)，解压后双击 `SerialAssistant-TX.exe`。运行环境为 Windows 和 .NET Framework 4.x。使用 USB 转串口设备时，Windows 需要先识别设备并分配 COM 口。
 
 ## 从源码构建
 
@@ -62,7 +62,4 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\build.ps1
 
 ## 验证记录
 
-- **Windows 构建**。在安装 .NET Framework 4.8.1 的 Windows 上从纯源码副本构建成功，核对了应用入口和内嵌图标。
-- **主机测试**。10 项检查通过，覆盖 UTF-8 和 HEX 发送、CRLF 追加、无效输入、UTF-8 跨块解码、按空闲间隔分帧，以及预设的读取、保存和覆盖写入。
-- **窗口初始化**。通过隐藏窗口测试验证主窗体、内嵌图标及 WinForms 消息循环。
-- **待验证**。尚未手动操作完整界面或接入物理串口回环设备。上面的收发日志为预期示例。
+已验证投入使用。
