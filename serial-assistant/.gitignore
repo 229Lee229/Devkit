@@ -1,0 +1,4 @@
+# Local builds and portable packages
+/*.exe
+/*.pdb
+/*.zip
